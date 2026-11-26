@@ -1,18 +1,18 @@
 # Evidência — Ciclo 0002
 
 ## Consistência
-OK. 800 linhas, colunas obrigatórias preenchidas, sem `id` duplicados, datas AAAA-MM-DD válidas, `versao` (v1) existe em `versoes/`, `variante` só `A`/`B`, valores sim/não válidos, `margem` preenchida sse `resultado=sim` e sempre em 0–1.
+OK. 800 linhas, colunas obrigatórias preenchidas, sem `id` duplicados, datas AAAA-MM-DD válidas, `versao` (v1) existe em `versoes/`, `variante` só `A`/`B`, valores sim/nêo válidos, `margem` preenchida sse `resultado=sim` e sempre em 0–1.
 
-## Por versão × variante (todo o período)
+## Por versêo × variante (todo o período)
 
-| versão | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| versêo | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | v1 | A | 500 | 20 | 4,00% | 92 | 18,40% | 2 | 0,40% | 2 | 0,40% | 0,31 (N=20) | 1,0153 | 5,448 |
 | v1 | B | 300 | 14 | 4,67% | 89 | 29,67% | 6 | 2,00% | 1 | 0,33% | 0,31 (N=14) | 0,9907 | 5,537 |
 
-## Por versão × variante (linhas não cobertas por ciclo anterior — data > 2026-02-01)
+## Por versêo × variante (linhas nêo cobertas por ciclo anterior — data > 2026-02-01)
 
-| versão | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| versêo | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | v1 | A | 300 | 15 | 5,00% | 58 | 19,33% | 1 | 0,33% | 0 | 0,00% | 0,31 (N=15) | 1,0066 | 5,437 |
 | v1 | B | 300 | 14 | 4,67% | 89 | 29,67% | 6 | 2,00% | 1 | 0,33% | 0,31 (N=14) | 0,9907 | 5,537 |
@@ -56,7 +56,7 @@ Novas: 600 linhas (2026-02-02 → 2026-04-26). Ciclo 0001 já cobria até 2026-0
 | 2026-W16 | 50 | 3 | 6,00% | 12 | 24,00% | 0 | 0,00% | 1 | 2,00% | 0,32 (N=3) | 0,9964 | 5,720 |
 | 2026-W17 | 50 | 4 | 8,00% | 10 | 20,00% | 0 | 0,00% | 0 | 0,00% | 0,31 (N=4) | 0,9572 | 5,640 |
 
-Semanas novas (não cobertas por ciclo 0001): W06 a W17 (12 semanas, 600 linhas), todas com N=50 — reportadas na mesma tabela acima (idênticas às linhas "todo o período" para essas semanas, já que W02–W05 são as únicas do ciclo anterior).
+Semanas novas (nêo cobertas por ciclo 0001): W06 a W17 (12 semanas, 600 linhas), todas com N=50 — reportadas na mesma tabela acima (idênticas às linhas "todo o período" para essas semanas, já que W02–W05 sêo as únicas do ciclo anterior).
 
 ## Por segmento × semana ISO
 

@@ -1,6 +1,6 @@
 ---
 name: otimizador
-description: LOOP-R · Otimizador. Escreve até N hipóteses testáveis (SE/ENTÃO/PORQUE/MUDANÇA) a partir da crítica. Nunca repete hipótese descartada.
+description: LOOP-R · Otimizador. Escreve até N hipóteses testáveis (SE/ENTêO/PORQUE/MUDANÇA) a partir da crítica. Nunca repete hipótese descartada.
 tools: Read, Write
 model: inherit
 ---
@@ -16,13 +16,13 @@ Até `max_hipoteses_por_ciclo` hipóteses, **uma única mudança cada**, neste f
 ```
 ## H<n> — <título curto>
 SE       <uma única mudança concreta no roteiro do Executor>
-ENTÃO    <métrica> deve ir de <atual> para <esperado>
+ENTêO    <métrica> deve ir de <atual> para <esperado>
 PORQUE   <evidência da crítica, citando a força: FORTE ou MODERADA>
 MUDANÇA  <o texto novo do trecho de executor.prompt.md, pronto para substituir>
 FORÇA    FORTE | MODERADA
 ```
 
-Ordene por força. Hipóteses cuja única base é evidência `FRACA` **não entram aqui**: acrescente-as ao final de `LOOP_DIR/memoria/observado-nao-testado.md` (uma linha: data, ciclo, hipótese, N).
+Ordene por força. Hipóteses cuja única base é evidência `FRACA` **nêo entram aqui**: acrescente-as ao final de `LOOP_DIR/memoria/observado-nao-testado.md` (uma linha: data, ciclo, hipótese, N).
 
 Se `critica.md` diz `CICLO INTERROMPIDO`, escreva só isso e pare.
 

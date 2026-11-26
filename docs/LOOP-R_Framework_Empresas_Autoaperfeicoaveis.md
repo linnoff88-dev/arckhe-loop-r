@@ -1,6 +1,6 @@
 # LOOP-R — Framework para Sistemas e Empresas Autoaperfeiçoáveis
 
-A metodologia **LOOP-R — Framework para Sistemas e Empresas Autoaperfeiçoáveis** parte de uma ideia simples: uma empresa não deve usar IA apenas para executar tarefas. Ela deve usar IA para **aprender com cada execução e melhorar continuamente o próprio sistema de trabalho**.
+A metodologia **LOOP-R — Framework para Sistemas e Empresas Autoaperfeiçoáveis** parte de uma ideia simples: uma empresa nêo deve usar IA apenas para executar tarefas. Ela deve usar IA para **aprender com cada execuçêo e melhorar continuamente o próprio sistema de trabalho**.
 
 > **A IA deixa de ser apenas uma ferramenta que responde e passa a fazer parte de um sistema que executa, observa, aprende, testa melhorias e evolui.**
 
@@ -20,7 +20,7 @@ A IA cria a proposta e termina ali.
 
 Na próxima proposta, praticamente começamos novamente.
 
-Mesmo que a empresa tenha feito 10.000 propostas, o sistema não necessariamente ficou melhor.
+Mesmo que a empresa tenha feito 10.000 propostas, o sistema nêo necessariamente ficou melhor.
 
 O **LOOP-R** muda isso.
 
@@ -30,13 +30,13 @@ A lógica passa a ser:
 
 Ou seja:
 
-> **cada trabalho realizado passa a alimentar a próxima versão do sistema.**
+> **cada trabalho realizado passa a alimentar a próxima versêo do sistema.**
 
 ---
 
 ## 2. O que significa uma empresa autoaperfeiçoável
 
-Não significa necessariamente uma IA modificando autonomamente seu próprio código ou seus pesos.
+Nêo significa necessariamente uma IA modificando autonomamente seu próprio código ou seus pesos.
 
 Para empresas, o conceito é mais amplo e muito mais utilizável.
 
@@ -72,7 +72,7 @@ Se piorou, descarta.
 
 ---
 
-## 3. Não é “mandar a IA melhorar”
+## 3. Nêo é “mandar a IA melhorar”
 
 Esse é provavelmente o maior erro que veremos.
 
@@ -80,17 +80,17 @@ Alguém cria um agente e diz:
 
 > “Analise seu trabalho e fique cada vez melhor.”
 
-Isso não é um sistema de autoaperfeiçoamento.
+Isso nêo é um sistema de autoaperfeiçoamento.
 
-É apenas uma instrução vaga.
+É apenas uma instruçêo vaga.
 
 Para existir melhoria real precisamos de:
 
-**evidência + métrica + memória + hipótese + experimento + avaliação.**
+**evidência + métrica + memória + hipótese + experimento + avaliaçêo.**
 
 Por isso a frase central do LOOP-R é:
 
-> **Não peça apenas para a IA melhorar. Faça cada execução produzir evidência, cada evidência gerar uma hipótese, cada hipótese virar um experimento e somente melhorias comprovadas entrarem na próxima versão.**
+> **Nêo peça apenas para a IA melhorar. Faça cada execuçêo produzir evidência, cada evidência gerar uma hipótese, cada hipótese virar um experimento e somente melhorias comprovadas entrarem na próxima versêo.**
 
 ---
 
@@ -113,11 +113,11 @@ Antes de tentar melhorar qualquer coisa, precisamos identificar:
 
 Exemplo:
 
-Uma empresa possui conversão de vendas de 3%.
+Uma empresa possui conversêo de vendas de 3%.
 
 O objetivo pode ser:
 
-> aumentar para 5% sem aumentar o custo de aquisição.
+> aumentar para 5% sem aumentar o custo de aquisiçêo.
 
 Agora existe algo concreto para otimizar.
 
@@ -127,19 +127,19 @@ Agora existe algo concreto para otimizar.
 
 O sistema precisa operar.
 
-Não existe aprendizado sem execução.
+Nêo existe aprendizado sem execuçêo.
 
 Exemplo:
 
 Um agente realiza:
 
-- prospecção;
+- prospecçêo;
 - pesquisa da empresa;
-- elaboração da abordagem;
+- elaboraçêo da abordagem;
 - envio;
 - follow-up.
 
-Cada execução gera dados.
+Cada execuçêo gera dados.
 
 ### O — Observe
 
@@ -162,14 +162,14 @@ Exemplo:
 ```text
 1000 mensagens enviadas
 
-Mensagem A → 2,1% conversão
+Mensagem A → 2,1% conversêo
 Mensagem B → 4,3%
 Mensagem C → 5,7%
 ```
 
 Agora existe evidência.
 
-Não é opinião.
+Nêo é opiniêo.
 
 É resultado.
 
@@ -185,7 +185,7 @@ Pode propor:
 - outra ferramenta;
 - mudança no workflow;
 - novo agente;
-- remoção de uma etapa;
+- remoçêo de uma etapa;
 - mudança na abordagem.
 
 Exemplo:
@@ -196,9 +196,9 @@ O sistema descobre:
 
 Cria uma hipótese:
 
-> “Mensagens abaixo de 80 palavras podem aumentar a conversão.”
+> “Mensagens abaixo de 80 palavras podem aumentar a conversêo.”
 
-Isso ainda não vira regra.
+Isso ainda nêo vira regra.
 
 Primeiro precisa ser testado.
 
@@ -212,9 +212,9 @@ A melhoria é:
 
 Se uma nova estratégia ganha da anterior:
 
-> ela passa a ser a nova versão.
+> ela passa a ser a nova versêo.
 
-Então começa outro ciclo.
+Entêo começa outro ciclo.
 
 ```text
 LOCATE
@@ -234,7 +234,7 @@ E cada volta deveria produzir um sistema um pouco melhor.
 
 ---
 
-## 5. A operação detalhada do LOOP-R
+## 5. A operaçêo detalhada do LOOP-R
 
 Dentro dessas cinco macroetapas existe um ciclo operacional mais completo:
 
@@ -248,16 +248,16 @@ Dentro dessas cinco macroetapas existe um ciclo operacional mais completo:
 | Propor | Como podemos melhorar? |
 | Testar | Essa hipótese realmente funciona? |
 | Validar | É realmente melhor? |
-| Promover | Deve virar a nova versão? |
+| Promover | Deve virar a nova versêo? |
 | Repetir | O que podemos melhorar agora? |
 
-É a combinação dessas etapas que cria a evolução.
+É a combinaçêo dessas etapas que cria a evoluçêo.
 
 ---
 
 ## 6. Por que existem vários agentes
 
-Uma das ideias fortes do LOOP-R é não colocar toda a responsabilidade em um único agente.
+Uma das ideias fortes do LOOP-R é nêo colocar toda a responsabilidade em um único agente.
 
 Podemos separar funções.
 
@@ -271,7 +271,7 @@ Exemplo:
 
 ### Observador
 
-Coleta os dados da execução.
+Coleta os dados da execuçêo.
 
 Exemplo:
 
@@ -284,7 +284,7 @@ Procura problemas.
 Pergunta:
 
 - O que funcionou?
-- O que não funcionou?
+- O que nêo funcionou?
 - Onde houve desperdício?
 
 ### Otimizador
@@ -303,17 +303,17 @@ Executa testes controlados.
 
 Por exemplo:
 
-**Versão A versus Versão B.**
+**Versêo A versus Versêo B.**
 
 ### Avaliador
 
-Determina qual versão ganhou.
+Determina qual versêo ganhou.
 
-Não pelo gosto do agente.
+Nêo pelo gosto do agente.
 
 Pela métrica.
 
-### Guardião
+### Guardiêo
 
 Verifica:
 
@@ -334,13 +334,13 @@ Sem memória:
 
 Com memória:
 
-> cada aprendizado passa a fazer parte da organização.
+> cada aprendizado passa a fazer parte da organizaçêo.
 
 ### Meta-agente
 
 É provavelmente o componente mais avançado.
 
-Ele não trabalha diretamente no problema.
+Ele nêo trabalha diretamente no problema.
 
 Ele observa **o próprio sistema de agentes**.
 
@@ -361,7 +361,7 @@ Aqui começamos a nos aproximar de uma lógica realmente recursiva.
 
 ---
 
-## 7. A evolução de maturidade
+## 7. A evoluçêo de maturidade
 
 ### Nível 1 — PROMPT
 
@@ -380,7 +380,7 @@ Planejamento
 ↓
 Ferramentas
 ↓
-Execução
+Execuçêo
 ↓
 Resultado
 ```
@@ -412,7 +412,7 @@ Agentes
 ↓
 Meta-agente
 ↓
-Avaliação
+Avaliaçêo
 ↓
 Redesign
 ↓
@@ -421,20 +421,20 @@ Agentes melhores
 
 ### Nível 5 — EMPRESA AUTOAPERFEIÇOÁVEL
 
-Aqui não temos apenas agentes melhorando.
+Aqui nêo temos apenas agentes melhorando.
 
-A organização inteira possui loops.
+A organizaçêo inteira possui loops.
 
 ```text
 CLIENTE
 ↓
-OPERAÇÃO
+OPERAÇêO
 ↓
 DADOS
 ↓
 APRENDIZADO
 ↓
-EXPERIMENTAÇÃO
+EXPERIMENTAÇêO
 ↓
 PROCESSOS MELHORES
 ↓
@@ -463,7 +463,7 @@ Durante anos empresas buscaram:
 
 > “Tenho mais dados que meus concorrentes.”
 
-Mas todos terão acesso a modelos muito poderosos.
+Mas todos terêo acesso a modelos muito poderosos.
 
 Se duas empresas utilizarem o mesmo GPT, Claude ou Gemini, qual será a diferença?
 
@@ -471,13 +471,13 @@ Pode ser:
 
 > **qual delas aprende mais rapidamente com seus clientes e operações.**
 
-Então surge:
+Entêo surge:
 
 # Learning Loop Moat
 
 A vantagem competitiva deixa de ser somente:
 
-> quem possui mais informação.
+> quem possui mais informaçêo.
 
 E passa a ser:
 
@@ -504,7 +504,7 @@ Depois de alguns meses, as duas organizações podem ser radicalmente diferentes
 Imagine o sistema:
 
 ```text
-AGENTE DE PROSPECÇÃO
+AGENTE DE PROSPECÇêO
 ↓
 AGENTE DE PESQUISA
 ↓
@@ -556,19 +556,19 @@ O sistema recebe 10.000 chamados.
 
 Percebe que:
 
-**37% são sobre o mesmo problema.**
+**37% sêo sobre o mesmo problema.**
 
 O LOOP-R pode:
 
 1. localizar o problema;
 2. analisar os chamados;
 3. encontrar a causa;
-4. propor solução;
+4. propor soluçêo;
 5. testar nova resposta;
-6. medir satisfação;
+6. medir satisfaçêo;
 7. atualizar o agente;
-8. atualizar documentação;
-9. sugerir alteração no produto.
+8. atualizar documentaçêo;
+9. sugerir alteraçêo no produto.
 
 O atendimento deixou de apenas responder clientes.
 
@@ -585,7 +585,7 @@ Usuário
 ↓
 Feedback
 ↓
-IA identifica padrão
+IA identifica padrêo
 ↓
 Propõe melhoria
 ↓
@@ -597,12 +597,12 @@ Evals
 ↓
 Sandbox
 ↓
-Validação
+Validaçêo
 ↓
-Nova versão
+Nova versêo
 ```
 
-Agora o software participa da própria evolução.
+Agora o software participa da própria evoluçêo.
 
 ---
 
@@ -622,11 +622,11 @@ Com agentes:
 
 Com LOOP-R:
 
-> **IA melhora a forma como os objetivos são executados.**
+> **IA melhora a forma como os objetivos sêo executados.**
 
 E no estágio seguinte:
 
-> **IA melhora o sistema responsável por melhorar a execução.**
+> **IA melhora o sistema responsável por melhorar a execuçêo.**
 
 Essa é a parte recursiva.
 
@@ -636,11 +636,11 @@ Essa é a parte recursiva.
 
 Os prompts continuam importantes.
 
-Mas mudam de função.
+Mas mudam de funçêo.
 
-O prompt não precisa carregar toda a inteligência.
+O prompt nêo precisa carregar toda a inteligência.
 
-Ele passa a ser uma **instrução dentro de uma arquitetura**.
+Ele passa a ser uma **instruçêo dentro de uma arquitetura**.
 
 Você pode ter:
 
@@ -653,14 +653,14 @@ PROMPT DO OTIMIZADOR
 
 PROMPT DO AVALIADOR
 
-PROMPT DO GUARDIÃO
+PROMPT DO GUARDIêO
 
 PROMPT DO META-AGENTE
 ```
 
 Portanto:
 
-**o futuro não é sem prompts.**
+**o futuro nêo é sem prompts.**
 
 É:
 
@@ -681,7 +681,7 @@ Ela passa a saber:
 - o que falhou;
 - por que falhou;
 - para qual cliente funcionou;
-- em qual situação;
+- em qual situaçêo;
 - com qual modelo;
 - com qual custo;
 - com qual resultado.
@@ -692,9 +692,9 @@ Esse conhecimento vai alimentando os próximos ciclos.
 
 ## 15. O perigo: loops ruins também melhoram
 
-Autoaperfeiçoamento sem avaliação pode produzir:
+Autoaperfeiçoamento sem avaliaçêo pode produzir:
 
-**autoaprimoramento na direção errada.**
+**autoaprimoramento na direçêo errada.**
 
 Por exemplo:
 
@@ -720,11 +720,11 @@ Por isso precisamos de múltiplas métricas.
 
 ```text
 MAXIMIZAR
-Conversão
+Conversêo
 
 SEM PIORAR
 Margem
-Satisfação
+Satisfaçêo
 Churn
 Risco
 Compliance
@@ -734,18 +734,18 @@ Compliance
 
 ## 16. O papel dos EVALS
 
-**Evals são o coração do LOOP-R.**
+**Evals sêo o coraçêo do LOOP-R.**
 
 Porque precisamos responder:
 
-> A nova versão realmente é melhor?
+> A nova versêo realmente é melhor?
 
 Uma mudança pode parecer inteligente e ser pior.
 
 ```text
-Versão atual
+Versêo atual
       ↓
-Nova versão
+Nova versêo
       ↓
 TESTES
       ↓
@@ -753,12 +753,12 @@ EVALS
       ↓
 MELHOR?
  ↙            ↘
-SIM           NÃO
+SIM           NêO
 ↓              ↓
 PROMOVER     DESCARTAR
 ```
 
-Isso transforma opinião em engenharia.
+Isso transforma opiniêo em engenharia.
 
 ---
 
@@ -768,13 +768,13 @@ Toda melhoria deve poder ter:
 
 ### PROMOTION
 
-Nova versão comprovadamente superior entra em produção.
+Nova versêo comprovadamente superior entra em produçêo.
 
 ### ROLLBACK
 
 Se começar a gerar problemas:
 
-> retorna automaticamente para a versão anterior.
+> retorna automaticamente para a versêo anterior.
 
 É exatamente o que software moderno já faz com código.
 
@@ -830,11 +830,11 @@ Para aplicar em qualquer empresa, responda:
 ### 1. OBJETIVO
 O que queremos melhorar?
 
-### 2. EXECUÇÃO
+### 2. EXECUÇêO
 Quem realiza o trabalho?
 
 ### 3. EVIDÊNCIA
-Quais dados cada execução produz?
+Quais dados cada execuçêo produz?
 
 ### 4. MÉTRICA
 Como sabemos se foi bom?
@@ -858,7 +858,7 @@ O que nunca pode ser alterado automaticamente?
 Onde guardamos o aprendizado?
 
 ### 11. PROMOTION
-Quando a nova versão entra?
+Quando a nova versêo entra?
 
 ### 12. ROLLBACK
 Como retornamos se der errado?
@@ -870,19 +870,19 @@ Quem melhora o próprio sistema?
 
 ## 20. A fórmula do LOOP-R
 
-# EXECUÇÃO × EVIDÊNCIA × EXPERIMENTAÇÃO × MEMÓRIA = EVOLUÇÃO
+# EXECUÇêO × EVIDÊNCIA × EXPERIMENTAÇêO × MEMÓRIA = EVOLUÇêO
 
-Se faltar execução:
+Se faltar execuçêo:
 
-**não existem dados.**
+**nêo existem dados.**
 
 Se faltar evidência:
 
-**não existe aprendizado real.**
+**nêo existe aprendizado real.**
 
-Se faltar experimentação:
+Se faltar experimentaçêo:
 
-**não sabemos se a ideia funciona.**
+**nêo sabemos se a ideia funciona.**
 
 Se faltar memória:
 
@@ -896,7 +896,7 @@ Quando os quatro existem:
 
 ## 21. A mensagem maior da metodologia
 
-O LOOP-R não é simplesmente uma metodologia para agentes.
+O LOOP-R nêo é simplesmente uma metodologia para agentes.
 
 É uma maneira diferente de pensar empresas.
 
@@ -920,7 +920,7 @@ Essa terceira pergunta é muito mais poderosa.
 
 ## Framework para Sistemas e Empresas Autoaperfeiçoáveis
 
-### A evolução
+### A evoluçêo
 
 **PROMPT**
 
@@ -940,8 +940,8 @@ Essa terceira pergunta é muito mais poderosa.
 
 # EMPRESA AUTOAPERFEIÇOÁVEL
 
-> **A próxima geração de empresas não será apenas automatizada. Será capaz de aprender com cada execução e melhorar continuamente a maneira como trabalha.**
+> **A próxima geraçêo de empresas nêo será apenas automatizada. Será capaz de aprender com cada execuçêo e melhorar continuamente a maneira como trabalha.**
 
 Essa é a essência do **LOOP-R**:
 
-> **não automatizar apenas o trabalho; automatizar também parte do processo de aprender como fazer o trabalho melhor.**
+> **nêo automatizar apenas o trabalho; automatizar também parte do processo de aprender como fazer o trabalho melhor.**

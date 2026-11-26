@@ -2,7 +2,7 @@
 
 ## 1. Ideia central
 
-Autoaperfeiçoamento recursivo, aplicado a empresas, não precisa significar uma IA alterando diretamente seus próprios pesos ou criando uma superinteligência.
+Autoaperfeiçoamento recursivo, aplicado a empresas, nêo precisa significar uma IA alterando diretamente seus próprios pesos ou criando uma superinteligência.
 
 Na prática empresarial, o conceito mais útil é construir **loops fechados de melhoria** em que agentes:
 
@@ -12,7 +12,7 @@ Na prática empresarial, o conceito mais útil é construir **loops fechados de 
 4. propõem melhorias;
 5. testam alternativas;
 6. comparam resultados;
-7. promovem a melhor versão;
+7. promovem a melhor versêo;
 8. repetem o ciclo.
 
 A empresa deixa de usar IA apenas para executar e passa a usar IA para **melhorar continuamente a forma como executa**.
@@ -27,11 +27,11 @@ Humano → Processo → Resultado → Análise humana → Melhoria
 
 ## Empresa orientada por agentes
 
-Agente → Execução → Resultado → Avaliação → Melhoria → Nova execução
+Agente → Execuçêo → Resultado → Avaliaçêo → Melhoria → Nova execuçêo
 
 ## Empresa recursiva
 
-Agente → Execução → Métrica → Crítico → Otimizador → Experimento → Validador → Nova versão → Nova execução
+Agente → Execuçêo → Métrica → Crítico → Otimizador → Experimento → Validador → Nova versêo → Nova execuçêo
 
 O ciclo nunca termina.
 
@@ -49,7 +49,7 @@ LOOP-R significa:
 - **O — Operate:** executar o processo com agentes.
 - **O — Observe:** observar resultados e coletar métricas.
 - **P — Propose:** propor mudanças e experimentos.
-- **R — Reinforce:** testar, validar, promover e registrar a melhor versão.
+- **R — Reinforce:** testar, validar, promover e registrar a melhor versêo.
 
 Depois, o sistema volta ao início.
 
@@ -66,21 +66,21 @@ Boas características:
 - tem resultado mensurável;
 - contém erros, atrasos ou desperdício;
 - permite testar versões diferentes;
-- gera dados suficientes para comparação.
+- gera dados suficientes para comparaçêo.
 
 Exemplos:
 
-- prospecção comercial;
+- prospecçêo comercial;
 - atendimento;
-- geração de propostas;
+- geraçêo de propostas;
 - cobrança;
 - compras;
 - recrutamento;
-- criação de conteúdo;
+- criaçêo de conteúdo;
 - análise de documentos;
 - desenvolvimento de software;
 - suporte técnico;
-- gestão de fornecedores;
+- gestêo de fornecedores;
 - segurança do trabalho.
 
 ### Pergunta-chave
@@ -100,26 +100,26 @@ ENTRADA
 ↓
 AGENTE EXECUTOR
 ↓
-AÇÃO
+AÇêO
 ↓
 RESULTADO
 ```
 
-O primeiro objetivo não é deixar o agente perfeito.
+O primeiro objetivo nêo é deixar o agente perfeito.
 
-É tornar a execução **observável e comparável**.
+É tornar a execuçêo **observável e comparável**.
 
 ---
 
 # 6. Etapa O — Observe
 
-Toda execução deve gerar um registro.
+Toda execuçêo deve gerar um registro.
 
 Exemplo:
 
 ```yaml
 execution_id: 1832
-objective: gerar reunião comercial
+objective: gerar reuniêo comercial
 input: lead industrial
 strategy_version: v1.7
 model: modelo-A
@@ -136,19 +136,19 @@ human_feedback: mensagem longa demais
 
 ### Métricas possíveis
 
-- conversão;
+- conversêo;
 - receita;
 - custo;
 - latência;
 - taxa de erro;
-- satisfação;
+- satisfaçêo;
 - retrabalho;
 - qualidade;
 - número de intervenções humanas;
 - tokens consumidos;
-- lucro por execução.
+- lucro por execuçêo.
 
-Sem métrica não há autoaperfeiçoamento.
+Sem métrica nêo há autoaperfeiçoamento.
 
 ---
 
@@ -156,13 +156,13 @@ Sem métrica não há autoaperfeiçoamento.
 
 Agora entra o **Agente Crítico**.
 
-Ele não executa a tarefa principal.
+Ele nêo executa a tarefa principal.
 
 Ele analisa as execuções e pergunta:
 
 - O que funcionou?
 - O que falhou?
-- Existe padrão nos erros?
+- Existe padrêo nos erros?
 - Qual variável parece afetar o resultado?
 - Que hipótese podemos testar?
 
@@ -176,18 +176,18 @@ Pode propor:
 - ferramenta diferente;
 - modelo diferente;
 - nova sequência de etapas;
-- remoção de uma etapa;
-- criação de outro agente;
-- alteração da memória;
-- alteração da regra de decisão;
+- remoçêo de uma etapa;
+- criaçêo de outro agente;
+- alteraçêo da memória;
+- alteraçêo da regra de decisêo;
 - novo formato de saída;
-- novo critério de seleção.
+- novo critério de seleçêo.
 
 ---
 
 # 8. Etapa R — Reinforce
 
-Nunca coloque uma mudança diretamente em produção apenas porque outro agente a sugeriu.
+Nunca coloque uma mudança diretamente em produçêo apenas porque outro agente a sugeriu.
 
 Use o fluxo:
 
@@ -200,16 +200,16 @@ TESTE
 ↓
 EVAL
 ↓
-COMPARAÇÃO A/B
+COMPARAÇêO A/B
 ↓
 SEGURANÇA
 ↓
-APROVAÇÃO
+APROVAÇêO
 ↓
-PRODUÇÃO
+PRODUÇêO
 ```
 
-Se a nova versão for melhor, ela é promovida.
+Se a nova versêo for melhor, ela é promovida.
 
 Se for pior, é descartada.
 
@@ -243,7 +243,7 @@ Cria variantes e testes controlados.
 
 Compara versões usando métricas previamente definidas.
 
-## 7. Guardião
+## 7. Guardiêo
 
 Verifica segurança, compliance, custo e limites de autonomia.
 
@@ -269,23 +269,23 @@ IA executa tarefas utilizando ferramentas.
 
 ## Nível 2 — Agente avaliado
 
-Cada execução recebe nota ou métrica.
+Cada execuçêo recebe nota ou métrica.
 
 ## Nível 3 — Loop de melhoria
 
 A IA analisa seus erros e propõe mudanças.
 
-## Nível 4 — Experimentação automática
+## Nível 4 — Experimentaçêo automática
 
 A IA testa múltiplas versões e escolhe a melhor.
 
-## Nível 5 — Meta-otimização
+## Nível 5 — Meta-otimizaçêo
 
 A IA melhora prompts, ferramentas, modelos e arquitetura dos agentes.
 
 ## Nível 6 — Sistema empresarial autoaperfeiçoável
 
-Diversos processos da organização alimentam um loop comum de aprendizagem.
+Diversos processos da organizaçêo alimentam um loop comum de aprendizagem.
 
 ---
 
@@ -295,11 +295,11 @@ Para qualquer processo, responda:
 
 1. **O que o agente está tentando melhorar?**
 2. **Como sabemos objetivamente se melhorou?**
-3. **Que dados da execução serão armazenados?**
+3. **Que dados da execuçêo serêo armazenados?**
 4. **Quem encontra os erros?**
-5. **Quem propõe a nova versão?**
-6. **Como a nova versão será testada sem prejudicar produção?**
-7. **Quem ou o que autoriza a promoção da mudança?**
+5. **Quem propõe a nova versêo?**
+6. **Como a nova versêo será testada sem prejudicar produçêo?**
+7. **Quem ou o que autoriza a promoçêo da mudança?**
 
 Se essas sete perguntas estiverem respondidas, você já possui a base de um sistema de autoaperfeiçoamento.
 
@@ -310,7 +310,7 @@ Se essas sete perguntas estiverem respondidas, você já possui a base de um sis
 ```text
 Você é um Arquiteto de Sistemas de Autoaperfeiçoamento para empresas.
 
-Sua missão é transformar um processo empresarial comum em um sistema de agentes que executa, mede, aprende, experimenta e melhora continuamente.
+Sua missêo é transformar um processo empresarial comum em um sistema de agentes que executa, mede, aprende, experimenta e melhora continuamente.
 
 PROCESSO:
 [descreva o processo]
@@ -327,7 +327,7 @@ SAÍDAS:
 RESTRIÇÕES:
 [custos, compliance, segurança, ferramentas, limites]
 
-Crie a solução usando o framework LOOP-R:
+Crie a soluçêo usando o framework LOOP-R:
 
 1. LOCATE
 - identifique o ponto exato que deve ser otimizado;
@@ -355,8 +355,8 @@ Crie a solução usando o framework LOOP-R:
 - crie um ambiente de sandbox;
 - crie evals;
 - defina teste A/B;
-- defina critérios de promoção e rollback;
-- inclua aprovação humana nas mudanças de alto impacto.
+- defina critérios de promoçêo e rollback;
+- inclua aprovaçêo humana nas mudanças de alto impacto.
 
 Entregue:
 
@@ -366,9 +366,9 @@ C. responsabilidades de cada agente;
 D. dados e memória;
 E. métricas;
 F. experimentos;
-G. critérios de promoção;
+G. critérios de promoçêo;
 H. limites de segurança;
-I. primeira versão implementável;
+I. primeira versêo implementável;
 J. roadmap para aumentar a autonomia progressivamente.
 ```
 
@@ -381,7 +381,7 @@ Você é o CRÍTICO do sistema.
 
 Analise as últimas [N] execuções.
 
-Seu trabalho NÃO é executar novamente a tarefa.
+Seu trabalho NêO é executar novamente a tarefa.
 Seu trabalho é descobrir por que o desempenho foi bom ou ruim.
 
 Analise:
@@ -393,7 +393,7 @@ Analise:
 - ferramentas inadequadas;
 - contexto ausente;
 - decisões inconsistentes;
-- casos em que intervenção humana foi necessária.
+- casos em que intervençêo humana foi necessária.
 
 Para cada problema encontrado, entregue:
 
@@ -404,7 +404,7 @@ Para cada problema encontrado, entregue:
 5. como testar a hipótese;
 6. risco da mudança.
 
-Não proponha mudanças sem evidência nas execuções analisadas.
+Nêo proponha mudanças sem evidência nas execuções analisadas.
 ```
 
 ---
@@ -422,19 +422,19 @@ Você pode alterar somente:
 - escolha de ferramentas;
 - regras de roteamento;
 - parâmetros autorizados;
-- estratégia de recuperação de contexto.
+- estratégia de recuperaçêo de contexto.
 
-Você NÃO pode publicar nada diretamente em produção.
+Você NêO pode publicar nada diretamente em produçêo.
 
 Para cada melhoria proposta:
 
 1. explique a hipótese;
 2. informe o componente alterado;
-3. crie a versão candidata;
+3. crie a versêo candidata;
 4. defina a métrica que deve melhorar;
 5. defina o resultado mínimo necessário;
 6. indique possíveis efeitos colaterais;
-7. envie para experimentação.
+7. envie para experimentaçêo.
 
 Prefira mudanças pequenas e testáveis a grandes reescritas.
 ```
@@ -446,7 +446,7 @@ Prefira mudanças pequenas e testáveis a grandes reescritas.
 ```text
 Você é o EXPERIMENTADOR.
 
-Receba uma versão atual e uma ou mais versões candidatas.
+Receba uma versêo atual e uma ou mais versões candidatas.
 
 Crie um experimento controlado.
 
@@ -458,11 +458,11 @@ Defina:
 - métricas primárias;
 - métricas secundárias;
 - limites de segurança;
-- condição de interrupção.
+- condiçêo de interrupçêo.
 
-Execute ou prepare comparação A/B.
+Execute ou prepare comparaçêo A/B.
 
-Nunca escolha uma versão apenas por uma única execução excelente.
+Nunca escolha uma versêo apenas por uma única execuçêo excelente.
 Procure melhoria consistente e estatisticamente relevante para o contexto.
 ```
 
@@ -482,7 +482,7 @@ Avalie:
 - velocidade;
 - robustez;
 - segurança;
-- necessidade de intervenção humana.
+- necessidade de intervençêo humana.
 
 Resultado permitido:
 
@@ -490,9 +490,9 @@ PROMOVER
 REJEITAR
 TESTAR MAIS
 
-Explique a decisão utilizando os dados observados.
+Explique a decisêo utilizando os dados observados.
 
-Não promova uma versão que melhora a métrica principal provocando degradação inaceitável nas métricas de segurança ou custo.
+Nêo promova uma versêo que melhora a métrica principal provocando degradaçêo inaceitável nas métricas de segurança ou custo.
 ```
 
 ---
@@ -521,12 +521,12 @@ Pergunte:
 4. Algum agente deveria ser fundido?
 5. O sistema está aprendendo com seus erros?
 6. Estamos medindo a coisa certa?
-7. O ciclo de experimentação está rápido demais ou lento demais?
+7. O ciclo de experimentaçêo está rápido demais ou lento demais?
 8. Existe risco de Goodhart — otimizar a métrica e destruir o objetivo real?
 
 Proponha alterações na arquitetura.
 
-Toda alteração deve passar pelo mesmo pipeline de sandbox, avaliação e aprovação.
+Toda alteraçêo deve passar pelo mesmo pipeline de sandbox, avaliaçêo e aprovaçêo.
 ```
 
 ---
@@ -568,11 +568,11 @@ NOVO PLAYBOOK
 
 Reuniões qualificadas / contatos enviados.
 
-### Métricas de proteção
+### Métricas de proteçêo
 
 - opt-outs;
 - reclamações;
-- custo por reunião;
+- custo por reuniêo;
 - tempo por lead;
 - taxa de respostas negativas.
 
@@ -593,7 +593,7 @@ REVIEW AGENT
 ↓
 EVAL
 ↓
-ERROS DE PRODUÇÃO
+ERROS DE PRODUÇêO
 ↓
 ANÁLISE
 ↓
@@ -601,13 +601,13 @@ MELHORIA DO AGENTE DEV
 ↺
 ```
 
-O sistema não aprende apenas a programar melhor.
+O sistema nêo aprende apenas a programar melhor.
 
 Ele pode aprender:
 
 - que contexto deve buscar antes de editar;
 - quais testes deve criar;
-- quando deve pedir revisão humana;
+- quando deve pedir revisêo humana;
 - qual modelo usar em cada tarefa;
 - qual estratégia causa menos regressões.
 
@@ -622,10 +622,10 @@ Após milhares de conversas, o sistema identifica:
 - perguntas que causam abandono;
 - respostas que resolvem mais rápido;
 - situações que devem ser escaladas;
-- documentos que estão faltando;
+- documentos que estêo faltando;
 - etapas que confundem usuários.
 
-O resultado não é somente um chatbot melhor.
+O resultado nêo é somente um chatbot melhor.
 
 O próprio processo de atendimento pode ser redesenhado.
 
@@ -633,16 +633,16 @@ O próprio processo de atendimento pode ser redesenhado.
 
 # 21. A oportunidade de negócio
 
-A próxima geração de startups pode vender não apenas software que executa tarefas, mas software que **melhora seu próprio processo de execução**.
+A próxima geraçêo de startups pode vender nêo apenas software que executa tarefas, mas software que **melhora seu próprio processo de execuçêo**.
 
 Possíveis categorias:
 
 1. agentes verticais autoaperfeiçoáveis;
 2. plataformas de evals;
 3. memória organizacional;
-4. sistemas de experimentação automática;
+4. sistemas de experimentaçêo automática;
 5. observabilidade de agentes;
-6. otimização automática de prompts e tools;
+6. otimizaçêo automática de prompts e tools;
 7. governança de agentes;
 8. simuladores empresariais;
 9. agent factories;
@@ -660,7 +660,7 @@ Na era dos agentes aparece outra vantagem:
 
 A vantagem competitiva passa a ser:
 
-> A velocidade com que sua empresa transforma execução em aprendizado e aprendizado em uma versão melhor do sistema.
+> A velocidade com que sua empresa transforma execuçêo em aprendizado e aprendizado em uma versêo melhor do sistema.
 
 Duas empresas podem usar exatamente o mesmo modelo.
 
@@ -682,7 +682,7 @@ com:
 AUTONOMIA SEM CONTROLE
 ```
 
-O objetivo é criar **autonomia crescente com avaliação crescente**.
+O objetivo é criar **autonomia crescente com avaliaçêo crescente**.
 
 Quanto maior a capacidade de mudança do sistema, maior deve ser a qualidade dos evals, observabilidade, rollback, permissões e governança.
 
@@ -706,9 +706,9 @@ Comece experimentos automáticos e A/B tests.
 
 ### 10.000+ execuções
 
-Comece meta-otimização de arquitetura, modelos, ferramentas e políticas.
+Comece meta-otimizaçêo de arquitetura, modelos, ferramentas e políticas.
 
-Não tente criar um sistema totalmente autônomo no primeiro dia.
+Nêo tente criar um sistema totalmente autônomo no primeiro dia.
 
 ---
 
@@ -727,7 +727,7 @@ SAÍDA:
 
 MÉTRICA PRINCIPAL:
 
-MÉTRICAS DE PROTEÇÃO:
+MÉTRICAS DE PROTEÇêO:
 
 AGENTE EXECUTOR:
 
@@ -743,7 +743,7 @@ TIPOS DE EXPERIMENTOS:
 
 AMBIENTE DE SANDBOX:
 
-CRITÉRIO DE PROMOÇÃO:
+CRITÉRIO DE PROMOÇêO:
 
 CRITÉRIO DE ROLLBACK:
 
@@ -758,7 +758,7 @@ FREQUÊNCIA DO CICLO DE MELHORIA:
 
 # 26. Método prático em uma frase
 
-> Não tente fazer uma IA que "fica mais inteligente". Crie um sistema em que cada execução produz evidência, cada evidência gera uma hipótese, cada hipótese vira um experimento e apenas melhorias comprovadas entram na próxima versão.
+> Nêo tente fazer uma IA que "fica mais inteligente". Crie um sistema em que cada execuçêo produz evidência, cada evidência gera uma hipótese, cada hipótese vira um experimento e apenas melhorias comprovadas entram na próxima versêo.
 
 ---
 
@@ -767,10 +767,10 @@ FREQUÊNCIA DO CICLO DE MELHORIA:
 ```text
 AUTOAPERFEIÇOAMENTO EMPRESARIAL
 =
-EXECUÇÃO
+EXECUÇêO
 × OBSERVABILIDADE
 × EVALS
-× EXPERIMENTAÇÃO
+× EXPERIMENTAÇêO
 × MEMÓRIA
 × GOVERNANÇA
 ```
@@ -801,10 +801,10 @@ Se qualquer um desses componentes for zero, o loop fica fraco ou perigoso.
 
 ## Módulo 4 — Crítico e Otimizador
 - análise de falhas;
-- geração de hipóteses;
-- otimização de prompts e ferramentas.
+- geraçêo de hipóteses;
+- otimizaçêo de prompts e ferramentas.
 
-## Módulo 5 — Experimentação
+## Módulo 5 — Experimentaçêo
 - A/B;
 - sandbox;
 - canary;
@@ -820,7 +820,7 @@ Se qualquer um desses componentes for zero, o loop fica fraco ou perigoso.
 - melhorar agentes;
 - melhorar arquitetura;
 - roteamento de modelos;
-- criação automática de novos agentes.
+- criaçêo automática de novos agentes.
 
 ## Módulo 8 — Empresa Recursiva
 - vendas;
@@ -838,7 +838,7 @@ Construir um processo empresarial que:
 2. mede;
 3. encontra erros;
 4. propõe melhoria;
-5. testa nova versão;
+5. testa nova versêo;
 6. compara com baseline;
 7. promove ou rejeita;
 8. registra o aprendizado;
@@ -848,11 +848,11 @@ Construir um processo empresarial que:
 
 # 29. Conceito final
 
-A próxima vantagem competitiva não será simplesmente possuir o melhor modelo.
+A próxima vantagem competitiva nêo será simplesmente possuir o melhor modelo.
 
 Será possuir o **melhor sistema de aprendizagem ao redor do modelo**.
 
-Quem construir loops que aprendem mais rápido poderá transformar cada cliente, cada venda, cada erro e cada execução em melhoria acumulativa.
+Quem construir loops que aprendem mais rápido poderá transformar cada cliente, cada venda, cada erro e cada execuçêo em melhoria acumulativa.
 
 Esse é o caminho prático entre:
 

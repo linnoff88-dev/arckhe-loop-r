@@ -1,8 +1,8 @@
 # Evidência — ciclo 0004
 
-Dados consistentes: 0 ids duplicados, 0 obrigatórias vazias, 0 datas inválidas, `margem` presente sse `resultado=sim`, todos os valores sim/não válidos, `versao` existe em `versoes/`, `variante` ∈ {A,B}. Total de linhas no CSV: 1450 (era 850 em `ciclos/0003/evidencia.md`).
+Dados consistentes: 0 ids duplicados, 0 obrigatórias vazias, 0 datas inválidas, `margem` presente sse `resultado=sim`, todos os valores sim/nêo válidos, `versao` existe em `versoes/`, `variante` ∈ {A,B}. Total de linhas no CSV: 1450 (era 850 em `ciclos/0003/evidencia.md`).
 
-## (a) Linhas novas desde 2026-05-04 (não cobertas por `ciclos/0003/evidencia.md`, que ia até 2026-05-03)
+## (a) Linhas novas desde 2026-05-04 (nêo cobertas por `ciclos/0003/evidencia.md`, que ia até 2026-05-03)
 
 600 linhas novas, todas dentro da janela do experimento E0002 (`versao=v1`, variante A ou B).
 
@@ -27,13 +27,13 @@ Amostra mínima: 212/variante (`ciclos/0003/experimento.md`). Em andamento desde
 | A | 300 | 9 | 3,00% | 58 | 19,33% | 2 | 0,67% | 3 | 1,00% | 0,3178 (N=9) | 1,0028 | 5,380 |
 | B | 300 | 11 | 3,67% | 88 | 29,33% | 4 | 1,33% | 1 | 0,33% | 0,3245 (N=11) | 0,9821 | 5,550 |
 
-Diferença B−A (só como contagem, sem interpretação): resultado +0,67pp · resposta +10,00pp · reclamou +0,67pp · optout −0,67pp · margem +0,0067 · custo −0,0207 · tempo +0,170min.
+Diferença B−A (só como contagem, sem interpretaçêo): resultado +0,67pp · resposta +10,00pp · reclamou +0,67pp · optout −0,67pp · margem +0,0067 · custo −0,0207 · tempo +0,170min.
 
-## (c) Totais por versão × variante — todo o período, com janela do experimento separada
+## (c) Totais por versêo × variante — todo o período, com janela do experimento separada
 
 `versao` = v1 em 100% das 1450 linhas.
 
-| período | versão | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| período | versêo | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | pré-E0002 (2026-01-05→2026-05-03) | v1 | A | 550 | 23 | 4,18% | 101 | 18,36% | 2 | 0,36% | 2 | 0,36% | 0,3157 (N=23) | 1,0112 | 5,467 |
 | E0002 (2026-05-04→2026-07-26) | v1 | A | 300 | 9 | 3,00% | 58 | 19,33% | 2 | 0,67% | 3 | 1,00% | 0,3178 (N=9) | 1,0028 | 5,380 |
@@ -43,7 +43,7 @@ Nenhuma linha `variante=B` fora da janela do experimento.
 
 ### Consolidado (todo o período, sem separar por janela)
 
-| versão | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| versêo | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | v1 | A | 850 | 32 | 3,76% | 159 | 18,71% | 4 | 0,47% | 5 | 0,59% | 0,3163 (N=32) | 1,0082 | 5,437 |
 | v1 | B | 600 | 25 | 4,17% | 177 | 29,50% | 10 | 1,67% | 2 | 0,33% | 0,3168 (N=25) | 0,9864 | 5,543 |
@@ -82,6 +82,6 @@ Nenhuma linha `variante=B` fora da janela do experimento.
 
 ### Semana ISO × segmento
 
-Nenhuma combinação semana×segmento isolada atinge N ≥ 30 (volume semanal ≈ 50 linhas dividido entre 3 segmentos e, na janela do experimento, entre 2 variantes) — abaixo do N mínimo em todas.
+Nenhuma combinaçêo semana×segmento isolada atinge N ≥ 30 (volume semanal ≈ 50 linhas dividido entre 3 segmentos e, na janela do experimento, entre 2 variantes) — abaixo do N mínimo em todas.
 
 Linhas lidas: 1450 · Período: 2026-01-05 → 2026-07-26

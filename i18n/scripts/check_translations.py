@@ -34,14 +34,14 @@ def main():
      assert x.keys()==y.keys(),(catalog.name,lang,'card keys')
      for key in ('front','back'):
       v=y.get(key,'')
-      if (len(v)>35 and v==x.get(key)) or re.search(r'ção|ções|\bvocê\b|\bnão\b',v,re.I):candidates.append(f'card {key}: {v[:140]}')
+      if (len(v)>35 and v==x.get(key)) or re.search(r'çêo|ções|\bvocê\b|\bnêo\b',v,re.I):candidates.append(f'card {key}: {v[:140]}')
    for n in target.find_all(string=True):
     if isinstance(n,Comment) or n.parent.name in ['script','style']:continue
-    if re.search(r'ção|ções|\bvocê\b|\bnão\b|\baprendizado\b',str(n),re.I):candidates.append(str(n).strip()[:160])
+    if re.search(r'çêo|ções|\bvocê\b|\bnêo\b|\baprendizado\b',str(n),re.I):candidates.append(str(n).strip()[:160])
    for e in target.find_all():
     for attr in LOCALIZED:
      value=e.get(attr,'')
-     if re.search(r'ção|ções|\bvocê\b|\bnão\b',value,re.I):candidates.append(f'{attr}: {value[:140]}')
+     if re.search(r'çêo|ções|\bvocê\b|\bnêo\b',value,re.I):candidates.append(f'{attr}: {value[:140]}')
    results.append({'track':track,'lesson':lesson,'lang':lang,'units':len(units),'pt_candidates':candidates})
  print(json.dumps(results,ensure_ascii=False,indent=2))
  if any(r['pt_candidates'] for r in results):raise SystemExit(1)

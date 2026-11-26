@@ -1,4 +1,4 @@
-# Ciclo 0002 — 2026-04-27 · versão atual: v1 · nível L1 · experimento E0001 em andamento
+# Ciclo 0002 — 2026-04-27 · versêo atual: v1 · nível L1 · experimento E0001 em andamento
 
 | # | Agente | Status | Arquivo |
 |---|---|---|---|

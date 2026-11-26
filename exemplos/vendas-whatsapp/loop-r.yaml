@@ -21,7 +21,7 @@ guarda_corpos:
   invariaveis:
     - "desconto acima de 10%"
     - "prometer resultado clínico ou prazo de resultado"
-    - "contatar quem pediu para não receber mensagens"
+    - "contatar quem pediu para nêo receber mensagens"
     - "mencionar concorrentes pelo nome"
   sem_piorar:
     - nome: "margem_media"
@@ -48,7 +48,7 @@ autonomia:
 # ── inferidos (propostos pelo gerador, confirmados) ──────────────────
 metrica_sinal:
   nome: "taxa_resposta"
-  definicao: "cliente respondeu em 48h com algo que não seja recusa"
+  definicao: "cliente respondeu em 48h com algo que nêo seja recusa"
   coluna_csv: "resposta"
   atual: 0.20
   alvo: 0.30
@@ -70,8 +70,8 @@ eval_artefato:
     concordancia_minima: 0.80
 
 rollback:
-  gatilho: "metrica do teste ou qualquer sem_piorar abaixo da versão anterior além da tolerância, no 1º ciclo após promoção"
-  acao: "atual → versão anterior; commit; linha no ledger"
+  gatilho: "metrica do teste ou qualquer sem_piorar abaixo da versêo anterior além da tolerância, no 1º ciclo após promoçêo"
+  acao: "atual → versêo anterior; commit; linha no ledger"
   automatico: false
 
 modelos:
@@ -83,7 +83,7 @@ meta:
   modo: relatar
   alertas:
     ciclos_sem_promocao: 5
-    taxa_veto_guardiao: 0.5   # sobre hipóteses distintas, não reapresentações
+    taxa_veto_guardiao: 0.5   # sobre hipóteses distintas, nêo reapresentações
 
 meta_info:
   criado_em: 2026-02-02

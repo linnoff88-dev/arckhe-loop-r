@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera dados/execucoes.csv sintético para o exemplo vendas-whatsapp.
-Determinístico. --seed governa as semanas 1-4, --seed2 as demais (escolhido para que a amostra reflita as taxas desenhadas — é ilustração de um efeito real, não dado real). --ate AAAA-MM-DD corta a linha do tempo (simula 'até hoje').
+Determinístico. --seed governa as semanas 1-4, --seed2 as demais (escolhido para que a amostra reflita as taxas desenhadas — é ilustraçêo de um efeito real, nêo dado real). --ate AAAA-MM-DD corta a linha do tempo (simula 'até hoje').
 
 Linha do tempo (50 propostas/semana, seg→dom):
   sem 1–4   2026-01-05..02-01  v1 A            resposta 20%  conv 3%
@@ -8,7 +8,7 @@ Linha do tempo (50 propostas/semana, seg→dom):
   sem 17      2026-04-27..05-03  v1 A            20%   (E0001 descartado no ciclo 0002 por guarda-corpo; ciclo 0003 desenha E0002 em 05-04)
   sem 18–29   2026-05-04..07-26  v1 A vs B(H3)   A 20% / B 29% ; conv 3% / 4%
   sem 30      2026-07-27..08-02  v2 A            29%   (H3 promovida no ciclo 0004, 07-27)
-Total: 1.500 linhas. Segmento 'grande' responde ~5 p.p. menos (padrão real, MODERADO).
+Total: 1.500 linhas. Segmento 'grande' responde ~5 p.p. menos (padrêo real, MODERADO).
 """
 import csv, random, argparse, datetime as dt
 ap = argparse.ArgumentParser(); ap.add_argument("--ate", default="2026-08-02"); ap.add_argument("--out", required=True); ap.add_argument("--seed", type=int, default=42); ap.add_argument("--seed2", type=int, default=99); ap.add_argument("--seed3", type=int, default=3)
@@ -38,8 +38,8 @@ for sem in range(1, 31):
         recl = rng.random() < 0.01
         opt = rng.random() < 0.008
         rows.append([f"P{pid:04d}", d.isoformat(), ver, var, seg,
-                     "sim" if resp else "não", "sim" if conv else "não", margem,
-                     "sim" if recl else "não", "sim" if opt else "não",
+                     "sim" if resp else "nêo", "sim" if conv else "nêo", margem,
+                     "sim" if recl else "nêo", "sim" if opt else "nêo",
                      f"{rng.uniform(0.6, 1.4):.2f}", rng.randrange(3, 9), ""])
 rows.sort(key=lambda r: (r[1], r[0]))
 with open(a.out, "w", newline="") as f:

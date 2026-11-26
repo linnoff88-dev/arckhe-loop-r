@@ -1,19 +1,19 @@
 # Evidência — Ciclo 0001
 
 ## Consistência
-OK. 200 linhas, colunas obrigatórias preenchidas, sem ids duplicados, datas válidas, `versao` (v1) existe em `versoes/`, `variante` só `A` (sem experimento), valores sim/não válidos.
+OK. 200 linhas, colunas obrigatórias preenchidas, sem ids duplicados, datas válidas, `versao` (v1) existe em `versoes/`, `variante` só `A` (sem experimento), valores sim/nêo válidos.
 
-## Por versão × variante (todo o período)
+## Por versêo × variante (todo o período)
 
-| versão | variante | N | conversão (sim) | conversão % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| versêo | variante | N | conversêo (sim) | conversêo % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | v1 | A | 200 | 5 | 2,50% | 34 | 17,00% | 1 | 0,50% | 2 | 1,00% | 0,32 (N=5) | 1,0283 | 5,465 |
 
-Não há linhas de ciclos anteriores para excluir (ciclo 0001 é o primeiro).
+Nêo há linhas de ciclos anteriores para excluir (ciclo 0001 é o primeiro).
 
 ## Por segmento (N ≥ 30 — n_minimo_para_padrao)
 
-| segmento | N | conversão (sim) | conversão % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| segmento | N | conversêo (sim) | conversêo % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | pequeno | 92 | 3 | 3,26% | 20 | 21,74% | 1 | 1,09% | 2 | 2,17% | 0,31 (N=3) | 1,0201 | 5,272 |
 | medio | 78 | 1 | 1,28% | 8 | 10,26% | 0 | 0,00% | 0 | 0,00% | 0,32 (N=1) | 1,0472 | 5,577 |
@@ -21,7 +21,7 @@ Não há linhas de ciclos anteriores para excluir (ciclo 0001 é o primeiro).
 
 ## Por semana ISO (N ≥ 30)
 
-| semana | N | conversão (sim) | conversão % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| semana | N | conversêo (sim) | conversêo % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-W02 | 50 | 0 | 0,00% | 7 | 14,00% | 0 | 0,00% | 0 | 0,00% | — (N=0) | 1,0644 | 5,020 |
 | 2026-W03 | 50 | 0 | 0,00% | 9 | 18,00% | 0 | 0,00% | 0 | 0,00% | — (N=0) | 1,0172 | 5,800 |
@@ -51,6 +51,6 @@ Abaixo do N mínimo (N=30) em todas as 12 combinações segmento × semana — n
 
 ## Experimento em andamento
 
-Não há `ciclos/<anterior>/experimento.md` (ciclo 0001 é o primeiro do loop). Todas as 200 linhas são variante `A`; não há variante `B` no período. N/A.
+Nêo há `ciclos/<anterior>/experimento.md` (ciclo 0001 é o primeiro do loop). Todas as 200 linhas sêo variante `A`; nêo há variante `B` no período. N/A.
 
 Linhas lidas: 200 · Período: 2026-01-05 → 2026-02-01

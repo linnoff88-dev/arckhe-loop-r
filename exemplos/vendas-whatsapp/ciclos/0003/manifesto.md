@@ -1,4 +1,4 @@
-# Ciclo 0003 — 2026-05-04 · versão atual: v1 · nível L1 · sem experimento em andamento (E0001 encerrado no 0002)
+# Ciclo 0003 — 2026-05-04 · versêo atual: v1 · nível L1 · sem experimento em andamento (E0001 encerrado no 0002)
 
 | # | Agente | Status | Arquivo |
 |---|---|---|---|

@@ -1,22 +1,22 @@
 # Evidência — ciclo 0003
 
-Dados consistentes: 0 ids duplicados, 0 obrigatórias vazias, 0 datas inválidas, `margem` presente sse `resultado=sim`, todos os valores sim/não válidos, `versao=v1` existe em `versoes/`.
+Dados consistentes: 0 ids duplicados, 0 obrigatórias vazias, 0 datas inválidas, `margem` presente sse `resultado=sim`, todos os valores sim/nêo válidos, `versao=v1` existe em `versoes/`.
 
 ## (a) Linhas novas desde 2026-04-27 (só v1/A)
 
-Não coberto por `ciclos/0002/evidencia.md` (que ia até 2026-04-26).
+Nêo coberto por `ciclos/0002/evidencia.md` (que ia até 2026-04-26).
 
 | corte | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | v1/A, 2026-04-27→2026-05-03 | 50 | 3 | 6,00% | 9 | 18,00% | 0 | 0,00% | 0 | 0,00% | 0,3233 (N=3) | 0,9702 | 5,660 |
 
-Todas as 50 linhas novas são `v1`/`A` (sem outras versões/variantes no período).
+Todas as 50 linhas novas sêo `v1`/`A` (sem outras versões/variantes no período).
 
-## (b) Totais por versão × variante — todo o período, com período de E0001 separado
+## (b) Totais por versêo × variante — todo o período, com período de E0001 separado
 
 `versao` = v1 em 100% das 850 linhas. `variante` B só existe dentro da janela de E0001.
 
-| período | versão | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| período | versêo | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | pré-E0001 (2026-01-05→2026-02-01) | v1 | A | 200 | 5 | 2,50% | 34 | 17,00% | 1 | 0,50% | 2 | 1,00% | 0,3200 (N=5) | 1,0283 | 5,465 |
 | E0001 (2026-02-02→2026-04-26) | v1 | A | 300 | 15 | 5,00% | 58 | 19,33% | 1 | 0,33% | 0 | 0,00% | 0,3127 (N=15) | 1,0066 | 5,437 |
@@ -25,7 +25,7 @@ Todas as 50 linhas novas são `v1`/`A` (sem outras versões/variantes no períod
 
 Consolidado (todo o período, sem separar por janela):
 
-| versão | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
+| versêo | variante | N | resultado (sim) | resultado % | resposta (sim) | resposta % | reclamou (sim) | reclamou % | optout (sim) | optout % | margem média | custo médio | tempo médio (min) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | v1 | A | 550 | 23 | 4,18% | 101 | 18,36% | 2 | 0,36% | 2 | 0,36% | 0,3157 (N=23) | 1,0112 | 5,467 |
 | v1 | B | 300 | 14 | 4,67% | 89 | 29,67% | 6 | 2,00% | 1 | 0,33% | 0,3107 (N=14) | 0,9907 | 5,537 |
