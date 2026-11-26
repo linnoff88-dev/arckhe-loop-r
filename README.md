@@ -13,13 +13,13 @@ O LOOP-R transforma um processo do seu negêÂ³cio (propostas, atendimento, c
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/loop-r/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=Jv9QHUQQi0Q
 
 ## ê°Å¸Å½â Curso
 
-**LOOP-R: Sua Empresa que Aprende Sozinha** ê¢â¬â 5 trilhas, 21 aulas (~7,5 h), para donos e gestores 40+ sem base têÂ©cnica: **https://inematds.github.io/loop-r/curso/**
+**LOOP-R: Sua Empresa que Aprende Sozinha** ê¢â¬â 5 trilhas, 21 aulas (~7,5 h), para donos e gestores 40+ sem base têÂ©cnica: **https://linnoff88-dev.github.io/arckhe-/curso/**
 
 ## O que ele garante (e o que nêÂ£o)
 
@@ -35,7 +35,7 @@ Leia [docs/06-critica-e-viabilidade.md](docs/06-critica-e-viabilidade.md) antes 
 ## ComeêÂ§ar (Claude Code)
 
 ```bash
-git clone https://github.com/inematds/loop-r && cd loop-r
+git clone https://github.com/linnoff88-dev/loop-r && cd loop-r
 claude
 > /loop-r iniciar
 ```
@@ -87,11 +87,11 @@ docs/                visêÂ£o, crêÂ­tica, arquitetura, spec, agentes, m
 
 ---
 
-INEMA êÂ· [inema.club](https://inema.club) êÂ· [inema.pro](https://inema.pro)
+ARCKHÉ êÂ· [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· [ARCKHÉ.pro](https://ARCKHÉ.pro)
 
 ## VêÂ­deos
 
-[Assistir êÂ s 5 trilhas em vêÂ­deo](https://inematds.github.io/loop-r/videos/) (PT/EN/ES), com capêÂ­tulos e legendas. Produzido com [Explicavideos](https://inematds.github.io/explicavideos/guia/).
+[Assistir êÂ s 5 trilhas em vêÂ­deo](https://linnoff88-dev.github.io/arckhe-/videos/) (PT/EN/ES), com capêÂ­tulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-/guia/).
 
 ---
 

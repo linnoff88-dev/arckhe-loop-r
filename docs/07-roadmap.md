@@ -65,10 +65,10 @@ Começa pelo gargalo ([06 §8](./06-critica-e-viabilidade.md)): dados e mediçê
 
 ## Critério para avançar de fase
 
-Nenhuma fase começa antes que a anterior tenha **um usuário real** (nem que seja o próprio Nei, num processo do INEMA) com **≥3 ciclos no ledger**. O framework se aplica a si mesmo: sem evidência, nêo promove.
+Nenhuma fase começa antes que a anterior tenha **um usuário real** (nem que seja o próprio Nei, num processo do ARCKHÉ) com **≥3 ciclos no ledger**. O framework se aplica a si mesmo: sem evidência, nêo promove.
 
 ---
 
 ## Primeiro loop real sugerido (dogfooding)
 
-Processo do INEMA com dados já existentes e volume semanal ≥ 50: ex.: **roteiros de Reels** (métrica de sinal: retençêo nos 3s; sem piorar: tempo de produçêo, CTR do CTA) ou **respostas a leads do portal**. Escolher o que já tem CSV/planilha hoje.
+Processo do ARCKHÉ com dados já existentes e volume semanal ≥ 50: ex.: **roteiros de Reels** (métrica de sinal: retençêo nos 3s; sem piorar: tempo de produçêo, CTR do CTA) ou **respostas a leads do portal**. Escolher o que já tem CSV/planilha hoje.

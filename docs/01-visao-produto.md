@@ -114,4 +114,4 @@ Na apresentaçêo para leigos (curso e guia), nada disso aparece com esses nomes
 
 1. **Interface das 5 perguntas:** conversa no Claude Code (assumido), ou também um formulário web simples que gera o `loop-r.yaml` para baixar?
 2. **Primeiro domínio de referência:** vendas por WhatsApp (assumido nos exemplos) — ou atendimento?
-3. **Conta GitHub do repo:** `inematds/loop-r` (default do CLAUDE.md), salvo instruçêo contrária.
+3. **Conta GitHub do repo:** `linnoff88-dev/loop-r` (default do CLAUDE.md), salvo instruçêo contrária.

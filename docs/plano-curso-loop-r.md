@@ -159,5 +159,5 @@ Os níveis de autonomia (L0–L2) aparecem na 1.3 (maturidade) e na 4.4 (decisê
 
 1. Rodar `/formato-curso-v5` (invocaçêo manual, a skill bloqueia chamada automática) com este plano; confirmar as respostas da descoberta (§0).
 2. Saída em `curso/` do repo `loop-r` (uma pasta por trilha + landing). **Nêo** em `guia/` — `guia/index.html` é a landing+guia do produto e linka para `curso/`.
-3. Publicar: commit + push em `inematds/loop-r` (GitHub Pages da raiz). Card no portal via `/atualiza-portal` apontando para `https://inematds.github.io/loop-r/curso/`.
+3. Publicar: commit + push em `linnoff88-dev/loop-r` (GitHub Pages da raiz). Card no portal via `/atualiza-portal` apontando para `https://linnoff88-dev.github.io/arckhe-/curso/`.
 4. Revisar com `/revisar-curso` antes de publicar.

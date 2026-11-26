@@ -24,7 +24,7 @@ for lang,mp in common.items():
 for lang in ('en','es'):
     p=root/'curso'/lang/'index.html'; s=p.read_text(); m=common[lang]
     s=s.replace('lang="pt-BR"',f'lang="{lang}"')
-    s=s.replace('<title>LOOP-R: Sua Empresa que Aprende Sozinha · INEMA.CLUB PRO</title>', '<title>'+('LOOP-R: The Business That Learns on Its Own · INEMA.CLUB PRO' if lang=='en' else 'LOOP-R: Tu empresa aprende por sí sola · INEMA.CLUB PRO')+'</title>')
+    s=s.replace('<title>LOOP-R: Sua Empresa que Aprende Sozinha · ARCKHÉ AI PRO</title>', '<title>'+('LOOP-R: The Business That Learns on Its Own · ARCKHÉ AI PRO' if lang=='en' else 'LOOP-R: Tu empresa aprende por sí sola · ARCKHÉ AI PRO')+'</title>')
     s=s.replace('href="trilha-',f'href="{lang}/trilha-') if False else s
     # links already resolve from /curso/en/ to /curso/en/trilha; keep relative paths
     s=s.replace('href="../guia/"',f'href="../../guia/{lang}/"')
