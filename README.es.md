@@ -8,13 +8,13 @@ LOOP-R convierte un proceso de tu negocio (propuestas, atención al cliente, con
 
 ## 📖 Guía de uso
 
-Guía completa (presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-loop-r/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=Jv9QHUQQi0Q
 
 ## 🎓 Curso
 
-**LOOP-R: Tu empresa aprende por sí sola** — 5 rutas, 21 clases (~7,5 h), para propietarios y gestores de 40 años o más sin conocimientos técnicos: **https://linnoff88-dev.github.io/arckhe-/curso/es/**
+**LOOP-R: Tu empresa aprende por sí sola** — 5 rutas, 21 clases (~7,5 h), para propietarios y gestores de 40 años o más sin conocimientos técnicos: **https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/curso/es/**
 
 ## Qué garantiza (y qué no)
 
@@ -30,7 +30,7 @@ Lee [docs/06-critica-e-viabilidade.md](docs/06-critica-e-viabilidade.md) antes d
 ## Empezar (Claude Code)
 
 ```bash
-git clone https://github.com/linnoff88-dev/loop-r && cd loop-r
+git clone https://github.com/linnoff88-dev/arckhe-loop-r && cd loop-r
 claude
 > /loop-r iniciar
 ```
@@ -86,4 +86,4 @@ ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ.pro](https://ARCKHÉ.pro
 
 ## Videos
 
-[Mira las 5 rutas en video](https://linnoff88-dev.github.io/arckhe-/videos/es.html) (PT/EN/ES), con capítulos y subtítulos.
+[Mira las 5 rutas en video](https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/videos/es.html) (PT/EN/ES), con capítulos y subtítulos.

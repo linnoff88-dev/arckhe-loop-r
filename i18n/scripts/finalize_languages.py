@@ -30,7 +30,7 @@ for source in sources:
   else:text=text.replace('</div></div>',links+'</div></div>',1)
   text=re.sub(r'<link\b(?=[^>]*\brel=["\'](?:alternate|canonical)["\'])[^>]*>\s*','',text)
   head=''.join(f'<link rel="alternate" hreflang="{"pt-BR" if l=="pt" else l}" href="{paths[l]}">' for l in dest)
-  head+=f'<link rel="alternate" hreflang="x-default" href="{paths["pt"]}"><link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/{p.relative_to(ROOT).as_posix()}">'
+  head+=f'<link rel="alternate" hreflang="x-default" href="{paths["pt"]}"><link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/{p.relative_to(ROOT).as_posix()}">'
   text=re.sub(r'<style id="language-navigation-style">.*?</style>','',text,flags=re.S)
   text=re.sub(r'<script id="language-navigation-script">.*?</script>','',text,flags=re.S)
   text=text.replace('</head>',head+CSS+'</head>',1).replace('</body>',JS+'</body>',1)

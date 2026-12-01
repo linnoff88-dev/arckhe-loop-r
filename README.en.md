@@ -8,13 +8,13 @@ LOOP-R turns a business process (proposals, customer support, content…) into a
 
 ## 📖 User guide
 
-Full guide (overview + step-by-step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (overview + step-by-step): **https://linnoff88-dev.github.io/arckhe-loop-r/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=Jv9QHUQQi0Q
 
 ## 🎓 Course
 
-**LOOP-R: The Business That Learns on Its Own** — 5 tracks, 21 lessons (~7.5 h), for non-technical owners and managers aged 40+: **https://linnoff88-dev.github.io/arckhe-/curso/en/**
+**LOOP-R: The Business That Learns on Its Own** — 5 tracks, 21 lessons (~7.5 h), for non-technical owners and managers aged 40+: **https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/curso/en/**
 
 ## What it guarantees (and what it does not)
 
@@ -30,7 +30,7 @@ Read [docs/06-critica-e-viabilidade.md](docs/06-critica-e-viabilidade.md) before
 ## Get started (Claude Code)
 
 ```bash
-git clone https://github.com/linnoff88-dev/loop-r && cd loop-r
+git clone https://github.com/linnoff88-dev/arckhe-loop-r && cd loop-r
 claude
 > /loop-r iniciar
 ```
@@ -86,4 +86,4 @@ ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ.pro](https://ARCKHÉ.pro
 
 ## Videos
 
-[Watch the 5 tracks on video](https://linnoff88-dev.github.io/arckhe-/videos/en.html) (PT/EN/ES), with chapters and subtitles.
+[Watch the 5 tracks on video](https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/videos/en.html) (PT/EN/ES), with chapters and subtitles.

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LOOP-R — a empresa que aprende com cada execuçêo</title>
@@ -10,13 +11,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -45,7 +46,7 @@
   nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -75,7 +76,7 @@
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}.step pre{max-width:100%}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -96,7 +97,7 @@
   table.gar td:first-child{color:var(--txt)} table.gar td:last-child{color:var(--mut)}
   .quote{border-left:3px solid var(--amb);padding:6px 18px;margin:18px 0 0;color:var(--txt);font-family:Sora;font-size:1.05rem;line-height:1.5}
 </style>
-<link rel="alternate" hreflang="pt-BR" href="index.html"><link rel="alternate" hreflang="en" href="en/index.html"><link rel="alternate" hreflang="es" href="es/index.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/guia/index.html"><style id="language-navigation-style">
+<link rel="alternate" hreflang="pt-BR" href="index.html"><link rel="alternate" hreflang="en" href="en/index.html"><link rel="alternate" hreflang="es" href="es/index.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html"><style id="language-navigation-style">
 .language-links,.languages{display:inline-flex;align-items:center;gap:.5rem;font:12px system-ui;white-space:nowrap}.language-links a,.languages a{color:inherit;text-decoration:none}.language-links [aria-current=page],.languages [aria-current=page]{font-weight:700;text-decoration:underline}.language-links{padding:.5rem 1rem}.links>a[lang]{font:12px system-ui}.bar-inner{flex-wrap:wrap}.bar .languages{pointer-events:auto}header.top .wrap{flex-wrap:wrap}
 @media(max-width:760px){nav>.wrap{height:auto;min-height:60px;flex-wrap:wrap;gap:12px;padding-block:10px}nav .links{gap:10px;flex-wrap:wrap}}
 </style></head>
@@ -118,7 +119,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <a class="sec" href="../curso/">Curso</a>
     <span class="languages"><a lang="pt-BR" href="index.html">PT</a> · <a lang="en" href="en/index.html">EN</a> · <a lang="es" href="es/index.html">ES</a></span><button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/loop-r" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-loop-r" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,7 +133,7 @@
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
         <a class="btn ghost" href="../curso/">Fazer o curso</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/loop-r" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-loop-r" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <figure><img src="assets/hero.jpg" alt="LOOP-R — ciclo de melhoria contínua com IA"></figure>
@@ -143,7 +144,7 @@
   <span class="chip">Vídeo</span>
   <h2>Entenda em vídeo</h2>
   <p class="sub">O projeto explicado em poucos minutos.</p>
-  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/Jv9QHUQQi0Q" title="Entenda em vídeo" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/Jv9QHUQQi0Q" title="Entenda em vídeo" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
@@ -208,7 +209,7 @@ id,data,versao,variante,resposta,resultado,...</pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Clone e abra no Claude Code</h3>
     <p>O repositório já traz o runner, os nove assistentes e um exemplo completo que rodou de verdade.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/loop-r</span> <span class="k">&amp;&amp; cd</span> loop-r
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-loop-r</span> <span class="k">&amp;&amp; cd</span> loop-r
 <span class="k">claude</span></pre>
   </div></div>
 
@@ -289,7 +290,7 @@ Decisêo:     aprovar / rejeitar / esperar mais dados
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Markdown + YAML</div><div class="pill">Git</div><div class="pill">CSV</div>
     <p style="margin-top:18px">LOOP-R · Framework para Sistemas e Empresas Autoaperfeiçoáveis · v0.1.0 ·
-      <a href="https://github.com/linnoff88-dev/loop-r">linnoff88-dev/loop-r</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-loop-r">linnoff88-dev/loop-r</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
