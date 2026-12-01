@@ -1,4 +1,4 @@
-[![arckhe-loop-r — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-loop-r/)
+[![arckhe-loop-r — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html)
 
 # 🔁 LOOP-R — Framework para Sistemas e Empresas Autoaperfeiçoáveis
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
@@ -83,8 +83,8 @@ docs/                visão, crítica, arquitetura, spec, agentes, medição, ro
 
 ---
 
-ARCKHÉ AI · [https://linnoff88-dev.github.io/arckhe-loop-r](https://linnoff88-dev.github.io/arckhe-loop-r) · [https://linnoff88-dev.github.io/arckhe-loop-r](https://linnoff88-dev.github.io/arckhe-loop-r)
+ARCKHÉ AI · [https://linnoff88-dev.github.io/arckhe-loop-r](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html) · [https://linnoff88-dev.github.io/arckhe-loop-r](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html)
 
 ## Vídeos
 
-[Assistir às 5 trilhas em vídeo](https://linnoff88-dev.github.io/arckhe-loop-r/videos/) (PT/EN/ES), com capítulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-loop-r/guia/).
+[Assistir às 5 trilhas em vídeo](https://linnoff88-dev.github.io/arckhe-loop-r/videos/) (PT/EN/ES), com capítulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html).
