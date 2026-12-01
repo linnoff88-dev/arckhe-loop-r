@@ -58,7 +58,7 @@ Then:
 ```
 loop-r.yaml             loop profile (5 answers + inferred values)       docs/03
 .claude/agents/         9 agents: what each reads, writes, decides, avoids docs/04
-.claude/skills/loop-r/  the runner (/loop-r ...)
+.claude/skills/arckhe-loop-r/  the runner (/loop-r ...)
 versoes/                v1, v2… + atual → vN (git = promote/rollback)
 dados/                  execucoes.csv (universal adapter) + schema
 evals/                  yes/no rubric, minimum sample, cases

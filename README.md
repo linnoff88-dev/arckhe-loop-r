@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸âÂ LOOP-R ê¢â¬â Framework para Sistemas e Empresas AutoaperfeiêÂ§oêÂ¡veis
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
@@ -63,7 +63,7 @@ Depois:
 ```
 loop-r.yaml          ficha do loop (5 respostas + inferidos)         docs/03
 .claude/agents/      9 agentes: o que lêÂª, escreve, decide, nunca faz  docs/04
-.claude/skills/loop-r/  o runner (/loop-r ...)
+.claude/skills/arckhe-loop-r/  o runner (/loop-r ...)
 versoes/             v1, v2ê¢â¬Â¦ + atual ê¢â â vN  (git = promoêÂ§êÂ£o/rollback)
 dados/               execucoes.csv (adaptador universal) + esquema
 evals/               rubrica sim/nêÂ£o, amostra mêÂ­nima, casos
@@ -96,6 +96,6 @@ ARCKHÉ êÂ· [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· [ARCKHÉ.pro](https:/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

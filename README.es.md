@@ -58,7 +58,7 @@ Después:
 ```
 loop-r.yaml             ficha del ciclo (5 respuestas + valores inferidos) docs/03
 .claude/agents/         9 agentes: qué lee, escribe, decide y evita        docs/04
-.claude/skills/loop-r/  el runner (/loop-r ...)
+.claude/skills/arckhe-loop-r/  el runner (/loop-r ...)
 versoes/                v1, v2… + atual → vN (git = promoción/rollback)
 dados/                  execucoes.csv (adaptador universal) + esquema
 evals/                  rúbrica sí/no, muestra mínima y casos

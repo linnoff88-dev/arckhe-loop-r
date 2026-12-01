@@ -17,11 +17,11 @@ Como o LOOP-R vira software que "funciona direto". Decisões tomadas a partir da
 ## 2. Estrutura do repositório
 
 ```text
-loop-r/
+arckhe-loop-r/
 ├── README.md                    # o que é, 5 perguntas, como rodar
 ├── loop-r.yaml                  # contrato do loop (gerado das 5 perguntas)  → 03
 ├── .claude/
-│   ├── skills/loop-r/SKILL.md   # /loop-r iniciar | ciclo | promover | reverter | status
+│   ├── skills/arckhe-loop-r/SKILL.md   # /loop-r iniciar | ciclo | promover | reverter | status
 │   └── agents/                  # 9 subagentes, um .md cada                  → 04
 │       ├── executor.md
 │       ├── observador.md

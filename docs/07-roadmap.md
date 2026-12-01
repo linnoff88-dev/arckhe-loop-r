@@ -11,7 +11,7 @@ Começa pelo gargalo ([06 §8](./06-critica-e-viabilidade.md)): dados e mediçê
 | # | Item | Arquivo(s) | Pronto quando |
 |---|---|---|---|
 | 1 | Esquema do CSV + validador | `dados/esquema.md`, Observador | Observador rejeita CSV inválido com motivo em 1 linha |
-| 2 | Gerador de yaml (5 perguntas → `loop-r.yaml`) | `.claude/skills/loop-r/` (`iniciar`) | yaml passa nas 7 regras de validaçêo de [03 §4](./03-spec-loop-r-yaml.md) |
+| 2 | Gerador de yaml (5 perguntas → `loop-r.yaml`) | `.claude/skills/arckhe-loop-r/` (`iniciar`) | yaml passa nas 7 regras de validaçêo de [03 §4](./03-spec-loop-r-yaml.md) |
 | 3 | Cálculo de amostra mínima + frase de honestidade | Experimentador, `evals/amostra-minima.md` | mostra a tabela de [05 §3](./05-medicao-evals-guardrails.md) para o caso da pessoa |
 | 4 | 9 agentes como subagentes, prompts gerados do yaml | `.claude/agents/*.md` | cada um lê/escreve só o que o contrato de [04](./04-agentes.md) diz |
 | 5 | `/loop-r ciclo` — orquestra os 9 em sequência, grava `ciclos/NNNN/` | skill | manifesto 100% preenchido |
