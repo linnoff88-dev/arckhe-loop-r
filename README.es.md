@@ -82,7 +82,7 @@ docs/                   visión, crítica, arquitectura, especificación, agente
 
 ---
 
-ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ.pro](https://ARCKHÉ.pro)
+ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ## Videos
 

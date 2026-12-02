@@ -29,7 +29,7 @@ en={
 'Medir de verdade':'Measure for real','Saia sabendo qual quantidade prova, com uma lista de conferência sim/nêo para o seu artefato, e tendo decidido sobre três cartões reais.':'Leave knowing what sample size provides evidence, with a yes/no checklist for your work product, and having decided on three real cards.',
 'Da tarefa à empresa':'From task to business','Saia com a ficha do loop completa — as cinco respostas — e o primeiro cartêo de decisêo preenchido. É a entrega final.':'Leave with a complete loop profile — all five answers — and your first completed decision card. This is your final deliverable.',
 'aulas':'lessons','começar agora →':'start now →','Quer ver a ferramenta antes do curso? O guia do LOOP-R está em':'Want to see the tool before taking the course? The LOOP-R guide is at',
-'LOOP-R: Sua Empresa que Aprende Sozinha · ARCKHÉ AI PRO':'LOOP-R: The Business That Learns on Its Own · ARCKHÉ AI PRO'
+'LOOP-R: Sua Empresa que Aprende Sozinha · ARCKHÉ AI':'LOOP-R: The Business That Learns on Its Own · ARCKHÉ AI'
 }
 es={
 'Curso para donos e gestores 40+: monte um loop de melhoria com IA no seu negócio — evidência, hipótese, experimento, decisêo com cartêo e botêo de voltar atrás. Sem vídeo, sem instalar nada.':'Curso para propietarios y gestores de 40 años o más: crea un ciclo de mejora con IA para tu negocio — evidencia, hipótesis, experimentos, decisiones con tarjeta y opción para volver atrás. Sin videos ni instalaciones.',
@@ -58,7 +58,7 @@ es={
 'Medir de verdade':'Medir de verdad','Saia sabendo qual quantidade prova, com uma lista de conferência sim/nêo para o seu artefato, e tendo decidido sobre três cartões reais.':'Termina sabiendo qué tamaño de muestra aporta evidencia, con una lista sí/no para tu resultado y habiendo decidido sobre tres tarjetas reales.',
 'Da tarefa à empresa':'De la tarea a la empresa','Saia com a ficha do loop completa — as cinco respostas — e o primeiro cartêo de decisêo preenchido. É a entrega final.':'Termina con la ficha del ciclo completa —las cinco respuestas— y tu primera tarjeta de decisión rellenada. Ese es el resultado final.',
 'aulas':'clases','começar agora →':'empezar ahora →','Quer ver a ferramenta antes do curso? O guia do LOOP-R está em':'¿Quieres ver la herramienta antes del curso? La guía de LOOP-R está en',
-'LOOP-R: Sua Empresa que Aprende Sozinha · ARCKHÉ AI PRO':'LOOP-R: Tu empresa aprende por sí sola · ARCKHÉ AI PRO'
+'LOOP-R: Sua Empresa que Aprende Sozinha · ARCKHÉ AI':'LOOP-R: Tu empresa aprende por sí sola · ARCKHÉ AI'
 }
 for lang,mp in [('en',en),('es',es)]:
  p=root/'curso'/lang/'index.html'; s=p.read_text()

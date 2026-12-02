@@ -295,9 +295,9 @@
     "next lesson →",
     "siguiente clase →"
   ],
-  "Aula 3 · LOOP-R · ARCKHÉ AI PRO": [
-    "Lesson 3 · LOOP-R · ARCKHÉ AI PRO",
-    "Clase 3 · LOOP-R · ARCKHÉ AI PRO"
+  "Aula 3 · LOOP-R · ARCKHÉ AI": [
+    "Lesson 3 · LOOP-R · ARCKHÉ AI",
+    "Clase 3 · LOOP-R · ARCKHÉ AI"
   ],
   "R1  Tem no máximo 80 palavras?                                   sim/nêo\nR2  A primeira frase menciona algo específico do cliente?         sim/nêo\nR3  Tem exatamente UMA pergunta de fechamento?                    sim/nêo\nR4  Nêo promete prazo? (invariável)                               sim/nêo\nR5  Desconto, se houver, é de no máximo 10%? (invariável)         sim/nêo\nR6  Nêo contém erro sobre o produto (conferido na base)?          sim/nêo\nR7  Tom: sem exclamaçêo dupla, sem \"imperdível\", sem CAPS?         sim/nêo": [
     "R1  Is it no more than 80 words?                              yes/no\nR2  Does the first sentence mention something specific to the customer? yes/no\nR3  Is there exactly ONE closing question?                    yes/no\nR4  Does it avoid promising a timeline? (invariant)           yes/no\nR5  Is any discount no more than 10%? (invariant)             yes/no\nR6  Does it contain no product errors (checked against source)? yes/no\nR7  Tone: no double exclamation, “must-have,” or ALL CAPS?     yes/no",

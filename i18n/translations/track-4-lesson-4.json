@@ -407,9 +407,9 @@
     "next lesson →",
     "siguiente clase →"
   ],
-  "Aula 4 · LOOP-R · ARCKHÉ AI PRO": [
-    "Lesson 4 · LOOP-R · ARCKHÉ AI PRO",
-    "Clase 4 · LOOP-R · ARCKHÉ AI PRO"
+  "Aula 4 · LOOP-R · ARCKHÉ AI": [
+    "Lesson 4 · LOOP-R · ARCKHÉ AI",
+    "Clase 4 · LOOP-R · ARCKHÉ AI"
   ],
   "— hipótese: abrir a proposta citando a avaliaçêo que a cliente deixou\nResultado:   taxa de resposta 19,3% → 29,3%  (N = 300 vs 300, margem ok)\nVigiados:    reclamações 0 → 6  (tolerância 0)\nCusto:       R$ 41 neste ciclo  (teto R$ 50)\nDecisêo:     A segue — vigiado fora da tolerância": [
     "— hypothesis: open the proposal by mentioning the customer’s review\nResult:       reply rate 19.3% → 29.3% (N = 300 vs. 300, margin OK)\nGuardrails:   complaints 0 → 6 (tolerance 0)\nCost:         R$ 41 this cycle (R$ 50 ceiling)\nDecision:     A stays—guardrail outside tolerance",

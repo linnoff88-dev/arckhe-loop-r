@@ -579,9 +579,9 @@
     "complete the track →",
     "terminar la ruta →"
   ],
-  "Aula 4 · LOOP-R · ARCKHÉ AI PRO": [
-    "Lesson 4 · LOOP-R · ARCKHÉ AI PRO",
-    "Clase 4 · LOOP-R · ARCKHÉ AI PRO"
+  "Aula 4 · LOOP-R · ARCKHÉ AI": [
+    "Lesson 4 · LOOP-R · ARCKHÉ AI",
+    "Clase 4 · LOOP-R · ARCKHÉ AI"
   ],
   "Tenho um assistente de IA que faz esta tarefa no meu negócio: <descreva a tarefa — ex.: responder leads de portal imobiliário>.\nHoje a instruçêo que dei foi vaga: \"<cole a instruçêo vaga — ex.: seja mais persuasivo e vá melhorando>\".\nO número atual que eu sei é: <ex.: 20% dos leads respondem — ou \"nêo sei\">.\n\nReescreva a instruçêo em quatro partes, sem inventar números que eu nêo dei:\n1. EVIDÊNCIA — o que registrar por execuçêo, uma linha por vez, em até 5 colunas (uma delas obrigatoriamente \"o que aconteceu depois\").\n2. META — no formato \"de X para Y, sem piorar Z\", usando só o número que informei. Se eu disse \"nêo sei\", diga que a primeira tarefa é medir por 2 semanas e proponha o que medir.\n3. HIPÓTESE — uma frase \"SE [uma mudança só] ENTêO [efeito na meta] PORQUE [motivo]\".\n4. TESTE — como dividir em duas versões (atual e nova) e quantas execuções por versêo antes de decidir (para metas entre 20% e 30%, use cerca de 300 por versêo).\nTermine listando o que NêO pode mudar sem a minha aprovaçêo.": [
     "I have an AI assistant that does this task in my business: <describe the task—for example, reply to real estate portal leads>.\nToday, the instruction I gave was vague: “<paste the vague instruction—for example, be more persuasive and keep improving>.”\nThe current number I know is: <for example, 20% of leads reply—or “I don’t know”>.\n\nRewrite the instruction in four parts, without making up numbers I haven’t given you:\n1. EVIDENCE—what to record per execution, one row at a time, in up to 5 columns (one must be “what happened next”).\n2. GOAL—in the format “from X to Y, without worsening Z,” using only the number I provided. If I said “I don’t know,” say the first task is to measure for 2 weeks and suggest what to measure.\n3. HYPOTHESIS—one sentence: “IF [one change only] THEN [effect on the goal] BECAUSE [reason].”\n4. TEST—how to split into two versions (current and new) and how many executions per version to collect before deciding (for goals between 20% and 30%, use about 300 per version).\nEnd by listing what must NOT change without my approval.",

@@ -82,7 +82,7 @@ docs/                   overview, critique, architecture, spec, agents, measurem
 
 ---
 
-ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ.pro](https://ARCKHÉ.pro)
+ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ## Videos
 
