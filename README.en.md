@@ -82,7 +82,7 @@ docs/                   overview, critique, architecture, spec, agents, measurem
 
 ---
 
-ARCKHÉ · [ARCKHÉ AI](https://ARCKHÉ AI) · [ARCKHÉ AI](https://ARCKHÉ AI)
+ARCKHÉ · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ## Videos
 
