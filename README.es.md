@@ -86,4 +86,4 @@ ARCKHÉ · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · [ARCKHÉ 
 
 ## Videos
 
-[Mira las 5 rutas en video](https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/videos/es.html) (PT/EN/ES), con capítulos y subtítulos.
+[Mira las 5 rutas en video](https://linnoff88-dev.github.io/arckhe-loop-r/videos/es.html) (PT/EN/ES), con capítulos y subtítulos.

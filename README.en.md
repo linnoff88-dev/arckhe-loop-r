@@ -86,4 +86,4 @@ ARCKHÉ · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · [ARCKHÉ 
 
 ## Videos
 
-[Watch the 5 tracks on video](https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/videos/en.html) (PT/EN/ES), with chapters and subtitles.
+[Watch the 5 tracks on video](https://linnoff88-dev.github.io/arckhe-loop-r/videos/en.html) (PT/EN/ES), with chapters and subtitles.
