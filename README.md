@@ -83,7 +83,7 @@ docs/                visão, crítica, arquitetura, spec, agentes, medição, ro
 
 ---
 
-ARCKHÉ AI · [https://linnoff88-dev.github.io/arckhe-loop-r](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html) · [https://linnoff88-dev.github.io/arckhe-loop-r](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html)
+ARCKHÉ AI · [https://linnoff88-dev.github.io/arckhe-loop-r/](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html) · [https://linnoff88-dev.github.io/arckhe-loop-r/](https://linnoff88-dev.github.io/arckhe-loop-r/guia/index.html)
 
 ## Vídeos
 

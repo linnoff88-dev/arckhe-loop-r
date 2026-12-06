@@ -14,7 +14,7 @@ Full guide (overview + step-by-step): **https://linnoff88-dev.github.io/arckhe-l
 
 ## 🎓 Course
 
-**LOOP-R: The Business That Learns on Its Own** — 5 tracks, 21 lessons (~7.5 h), for non-technical owners and managers aged 40+: **https://linnoff88-dev.github.io/arckhe-loop-r/arckhe-/curso/en/**
+**LOOP-R: The Business That Learns on Its Own** — 5 tracks, 21 lessons (~7.5 h), for non-technical owners and managers aged 40+: **https://linnoff88-dev.github.io/arckhe-loop-r/curso/en/**
 
 ## What it guarantees (and what it does not)
 
